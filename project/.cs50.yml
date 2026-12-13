@@ -1,0 +1,14 @@
+submit50:
+  files: &submit50_files
+    - !exclude "__pycache__"
+    - !exclude "node_modules"
+    - !exclude "venv"
+    - !require README.md
+    - !require project.py
+    - !require test_project.py
+  style: false
+
+check50:
+  files: *submit50_files
+
+  
